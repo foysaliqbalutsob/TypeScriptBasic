@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var age = 25;
+console.log(age);
+var money;
+console.log(money);
+var quantities;
+quantities = [4, 5, 6, 11];
+console.log(quantities);
+var user = ["foysal", 2202113,];
+console.log(user);

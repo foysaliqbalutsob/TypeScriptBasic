@@ -565,7 +565,7 @@ These basic types provide a foundation for specifying the types of variables and
 
     - **Encapsulation and access modifiers** - 4 key principles of Object Oriented Programming (OOP): Inheritance, Abstraction, Encapsulation, Polymorphism. Encapsulation helps us to manage the visibility of class members. 4 Access modifiers: public, private, protected, readonly
 
-    ![Access Modifiers](images/access-modifiers.png)
+    ![Access Modifiers](/access-modifiers.png)
 
     ```js
       // public, private, protected, readonly
