@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var userNames;
+var userId;
+var isStudents;
+userNames = ["hfoysal", "Iqbal", "autsob"];
+console.log(userNames);
+userId = [2202113, 2202114, 2202115];
+isStudents = [true, false, true];
+console.log("".concat(userNames[0], " is a  student(").concat(isStudents[0], ").His id is ").concat(userId[0]));
+userNames.sort();
+console.log(userNames);
